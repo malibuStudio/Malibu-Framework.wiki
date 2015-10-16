@@ -1,5 +1,6 @@
 # Malibu Framework
-### Made with :heart: by Malibu Studio
+
+Made with :heart: by Malibu Studio
 
 ## Buttons
 
